@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nupur ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#ff6b81,#ff9a9e);
+font-family:Arial,sans-serif;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+font-size:2.5rem;
+margin:10px;
+}
+
+h2{
+font-size:1.8rem;
+color:#fff7c2;
+}
+
+button{
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:white;
+color:#ff4d6d;
+font-weight:bold;
+}
+
+#msg{
+display:none;
+margin-top:20px;
+font-size:1.4rem;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-100px);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will You Be Mine Forever? ❤️</h1>
+<h2>Nupur 🌹</h2>
+
+<button onclick="showLove()">Yes ❤️</button>
+
+<div id="msg">
+💖 Yay Nupur! 💖<br>
+You made my day ❤️🌹
+</div>
+
+<script>
+function showLove(){
+document.getElementById("msg").style.display="block";
+}
+
+for(let i=0;i<20;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*4)+"s";
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
